@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large model files (optional: use Git LFS if needed)
+*.h5
+*.hdf5
+*.zip
+*.tar.gz
+
+# Data / images you don't want in Git
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.csv
+
+# IDE / system files
+.vscode/
+.DS_Store
+Thumbs.db
